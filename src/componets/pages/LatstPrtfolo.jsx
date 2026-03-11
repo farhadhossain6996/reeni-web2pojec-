@@ -137,7 +137,11 @@ export default function LatstPrtfolo() {
                   </p>
                 </div>
               <div className="lg:w-[45%] md:w-[45%] w-full">
+<<<<<<< HEAD
                   <p className="font-rubik text-base text-[#5D6570] group-hover:text-black leading-8 lg:w-[80%] md:w-[80%] w-full    ">
+=======
+                  <p className="font-rubik text-base text-[#5D6570] leading-8 lg:w-[80%] md:w-[80%] w-full    ">
+>>>>>>> 3f77ff7d08984ad25dd02ed1acf674819b15001c
                   My work is driven by the belief that thoughtful design and
                   strategic planning can empowe brands strategic planning can
                   empower brands
@@ -150,7 +154,11 @@ export default function LatstPrtfolo() {
             </div>
             <div className="group">
 
+<<<<<<< HEAD
               <div className="lg:flex md:flex items-center justify-between  group-hover:bg-primary transition-all duration-300  hover:py-8 px-5 group-hover:text-black">
+=======
+              <div className="lg:flex md:flex items-center justify-between  group-hover:bg-primary transition-all duration-300  hover:py-8 px-5 hover:text-black">
+>>>>>>> 3f77ff7d08984ad25dd02ed1acf674819b15001c
                <div className="lg:text-start  text-center lg:w-[15%] md:w-[15%] w-full">
                  <div className=" border-2 border-[#141414] p-4.5 inline-block rounded-full text-[30px] ">
                   <IoCalendarClearOutline  />
@@ -161,7 +169,11 @@ export default function LatstPrtfolo() {
                   <p className="text-[18px] font-normal leading-7 text-center lg:text-start md:text-start">21 Done</p>
                 </div>
               <div className="lg:w-[45%] md:w-[45%] w-full">
+<<<<<<< HEAD
                   <p className="font-rubik text-base text-[#5D6570] group-hover:text-black leading-8  lg:w-[80%] md:w-[80%] w-full  ">
+=======
+                  <p className="font-rubik text-base text-[#5D6570] leading-8  lg:w-[80%] md:w-[80%] w-full  ">
+>>>>>>> 3f77ff7d08984ad25dd02ed1acf674819b15001c
                   In this portfolio, you’ll find a curated selection of projects
 that highlight my skills in Main Areas, e.g., responsive web
 design
@@ -184,7 +196,11 @@ design
                   <p className="text-[18px] font-normal leading-7 text-center lg:text-start md:text-start">20 Done</p>
                 </div>
                <div className="lg:w-[45%] md:w-[45%] w-full">
+<<<<<<< HEAD
                  <p className="font-rubik text-base text-[#5D6570] group-hover:text-black leading-8  lg:w-[80%] md:w-[80%] w-full">
+=======
+                 <p className="font-rubik text-base text-[#5D6570] leading-8  lg:w-[80%] md:w-[80%] w-full">
+>>>>>>> 3f77ff7d08984ad25dd02ed1acf674819b15001c
                   My work is driven by the belief that thoughtful design and
                  strategic planning can empowe brands strategic planning  can empower brands
                 </p>

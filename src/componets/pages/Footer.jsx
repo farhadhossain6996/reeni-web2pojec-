@@ -59,6 +59,7 @@ export default function Footer() {
         <p className='text-base font-rubik font-normal text-black '>01245789321</p>
   </div>
 <div className="flex items-center gap-x-2 pt-7.5">
+<<<<<<< HEAD
     <div className="bg-hedicon/6 p-3 inline-block hover:bg-primary hover:text-white ease-in-out  duration-300 cursor-pointer rounded-full">
 <FaInstagram />
 </div>
@@ -69,6 +70,18 @@ export default function Footer() {
 <FaTwitter  />
 </div>
 <div className="bg-hedicon/6 p-3 inline-block hover:bg-primary hover:text-white ease-in-out  duration-300 cursor-pointer rounded-full">
+=======
+    <div className="bg-hedicon/6 p-3 inline-block hover:scale-110 ease-in-out  duration-300 cursor-pointer rounded-full">
+<FaInstagram />
+</div>
+<div className="bg-hedicon/6 p-3 inline-block hover:scale-110 ease-in-out  duration-300 cursor-pointer rounded-full">
+<FaLinkedinIn />
+</div>
+<div className="bg-hedicon/6 p-3 inline-block hover:scale-110 ease-in-out  duration-300 cursor-pointer rounded-full">
+<FaTwitter  />
+</div>
+<div className="bg-hedicon/6 p-3 inline-block hover:scale-110 ease-in-out  duration-300 cursor-pointer rounded-full">
+>>>>>>> 3f77ff7d08984ad25dd02ed1acf674819b15001c
 <FaFacebookF  />
 </div>
 </div>

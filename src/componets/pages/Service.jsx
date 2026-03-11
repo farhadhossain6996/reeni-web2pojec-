@@ -28,7 +28,11 @@ function Service() {
           </p>
         </div>
 
+<<<<<<< HEAD
         <div className="lg:flex  items-center justify-between lg:mt-15 mt-7.5 gap-7.5">
+=======
+        <div className="lg:flex  items-center justify-between lg:mt-15 mt-7.5">
+>>>>>>> 3f77ff7d08984ad25dd02ed1acf674819b15001c
           {/* LeftSide */}
 
           <div className="lg:w-1/2 w-full  space-y-5 ">
@@ -285,6 +289,7 @@ function Service() {
 
         <div className=" border border-[#9F9F9F] lg:mt-30.5 mt-15">
           <div className="grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1">
+<<<<<<< HEAD
            <div className="border border-[#9F9F9F] flex items-center justify-center h-28">
              <img  src={linear} />
            </div>
@@ -312,6 +317,18 @@ function Service() {
              <div className="border border-[#9F9F9F] flex items-center justify-center h-28">
              <img  src={asana} />
            </div>
+=======
+            <img className="w-full border border-[#9F9F9F]" src={linear} />
+            <img className="w-full border border-[#9F9F9F]" src={framer} />
+            <img className="w-full border border-[#9F9F9F]" src={notion} />
+            <img className="w-full border border-[#9F9F9F]" src={slack} />
+          </div>
+          <div className="grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1">
+            <img className="w-full border border-[#9F9F9F]" src={medium} />
+            <img className="w-full border border-[#9F9F9F]" src={upwork} />
+            <img className="w-full border border-[#9F9F9F]" src={amazon} />
+            <img className="w-full border border-[#9F9F9F]" src={asana} />
+>>>>>>> 3f77ff7d08984ad25dd02ed1acf674819b15001c
           </div>
         </div>
       </Container>
